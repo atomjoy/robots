@@ -31,4 +31,4 @@ Disallow: /
 # Pozwolenie dla reszty
 User-agent: *
 Disallow:
-Sitemap: https://atomjoy.lol/sitemap.xml
+Sitemap: https://example.com/sitemap.xml
