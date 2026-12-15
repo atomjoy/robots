@@ -1,2 +1,50 @@
-# robots
-Blokowanie indeksowania w pliku robots.txt dla strony internetowej.
+# Website Robots.txt
+
+Plik `robots.txt` dla strony internetowej.
+
+## Pozwól na indeksowanie
+
+```sh
+User-agent: *
+Disallow:
+Sitemap: https://example.com/sitemap.xml
+```
+
+## Zabroń Google i AI
+
+```sh
+# Blokada wszystkich robotów Google (w tym AI)
+User-agent: Googlebot
+User-agent: Googlebot-Image
+User-agent: Googlebot-Video
+User-agent: Googlebot-News
+User-agent: Storebot-Google
+User-agent: AdsBot-Google
+User-agent: AdsBot-Google-Mobile
+User-agent: Mediapartners-Google
+User-agent: Google-Extended
+User-agent: GoogleOther
+User-agent: GoogleOther-Image
+User-agent: GoogleOther-Video
+User-agent: Google-InspectionTool
+User-agent: Google-CloudVertexBot
+Disallow: /
+
+# Blokada popularnych robotów AI innych firm
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: OAI-SearchBot
+User-agent: ClaudeBot
+User-agent: Claude-Web
+User-agent: anthropic-ai
+User-agent: PerplexityBot
+User-agent: Bytespider
+User-agent: CCBot
+User-agent: Meta-ExternalAgent
+Disallow: /
+
+# Pozwolenie dla reszty
+User-agent: *
+Disallow:
+Sitemap: https://example.com/sitemap.xml
+```
